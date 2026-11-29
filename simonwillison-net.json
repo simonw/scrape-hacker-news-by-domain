@@ -1,5 +1,15 @@
 [
     {
+        "id": "50689270",
+        "title": "Code-driven AI illustrations more useful than images from dedicated image models",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "dt": "2026-11-29T16:12:12",
+        "points": 1,
+        "submitter": "lumpa",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50689270",
+        "numComments": 0
+    },
+    {
         "id": "50685113",
         "title": "Code-driven AI illustrations more useful than images from dedicated image models",
         "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
@@ -288,15 +298,5 @@
         "submitter": "simonw",
         "commentsUrl": "https://news.ycombinator.com/item?id=50273753",
         "numComments": 54
-    },
-    {
-        "id": "50263175",
-        "title": "Seam Cutter",
-        "url": "https://simonwillison.net/2026/Oct/25/seam-cutter/",
-        "dt": "2026-10-27T17:57:37",
-        "points": 4,
-        "submitter": "hn9zmdcaou",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50263175",
-        "numComments": 1
     }
 ]
