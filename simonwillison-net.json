@@ -1,5 +1,15 @@
 [
     {
+        "id": "50685113",
+        "title": "Code-driven AI illustrations more useful than images from dedicated image models",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "dt": "2026-11-29T04:54:01",
+        "points": 2,
+        "submitter": "thunderbong",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50685113",
+        "numComments": 0
+    },
+    {
         "id": "50680097",
         "title": "Code-driven AI illustrations more useful than images from dedicated image models",
         "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
@@ -288,15 +298,5 @@
         "submitter": "hn9zmdcaou",
         "commentsUrl": "https://news.ycombinator.com/item?id=50263175",
         "numComments": 1
-    },
-    {
-        "id": "50256393",
-        "title": "Hello Python 3.15, goodbye 3.10, and now I can use 3.11",
-        "url": "https://simonwillison.net/2026/Oct/12/python-3-15/",
-        "dt": "2026-10-27T09:11:20",
-        "points": 3,
-        "submitter": "lumpa",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50256393",
-        "numComments": 0
     }
 ]
