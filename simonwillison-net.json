@@ -1,5 +1,15 @@
 [
     {
+        "id": "50698827",
+        "title": "Lenny's Podcast: Coding is solved\u2013now what do we do?",
+        "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+        "dt": "2026-11-30T12:14:26",
+        "points": 1,
+        "submitter": "milali",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50698827",
+        "numComments": 0
+    },
+    {
         "id": "50693785",
         "title": "Datasette-Charts 0.5a0",
         "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
@@ -288,15 +298,5 @@
         "submitter": "hnisjafx40",
         "commentsUrl": "https://news.ycombinator.com/item?id=50319873",
         "numComments": 4
-    },
-    {
-        "id": "50303018",
-        "title": "Building a multiplayer game world with autonomous Fable-class models",
-        "url": "https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world/",
-        "dt": "2026-10-30T12:31:15",
-        "points": 1,
-        "submitter": "ZeljkoS",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50303018",
-        "numComments": 0
     }
 ]
