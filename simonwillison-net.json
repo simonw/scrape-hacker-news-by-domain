@@ -1,5 +1,15 @@
 [
     {
+        "id": "50715245",
+        "title": "Week Progress",
+        "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+        "dt": "2026-12-01T14:12:06",
+        "points": 2,
+        "submitter": "ac-ciano",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50715245",
+        "numComments": 0
+    },
+    {
         "id": "50698827",
         "title": "Lenny's Podcast: Coding is solved\u2013now what do we do?",
         "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
@@ -288,15 +298,5 @@
         "submitter": "torutofu",
         "commentsUrl": "https://news.ycombinator.com/item?id=50336840",
         "numComments": 54
-    },
-    {
-        "id": "50319873",
-        "title": "GPT-6.1 Terra",
-        "url": "https://simonwillison.net/2026/Oct/26/gpt-61-terra/",
-        "dt": "2026-10-31T20:32:17",
-        "points": 16,
-        "submitter": "hnisjafx40",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50319873",
-        "numComments": 4
     }
 ]
