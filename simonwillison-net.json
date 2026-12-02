@@ -1,13 +1,23 @@
 [
     {
+        "id": "50724865",
+        "title": "Large CSV Imports in Datasette (Datasette Advent Day 1)",
+        "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+        "dt": "2026-12-02T04:06:14",
+        "points": 1,
+        "submitter": "lumpa",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50724865",
+        "numComments": 0
+    },
+    {
         "id": "50724017",
         "title": "Code-driven AI illustrations are more useful than images from image models",
         "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
         "dt": "2026-12-02T01:56:11",
-        "points": 16,
+        "points": 39,
         "submitter": "gmays",
         "commentsUrl": "https://news.ycombinator.com/item?id=50724017",
-        "numComments": 2
+        "numComments": 5
     },
     {
         "id": "50715245",
@@ -64,10 +74,10 @@
         "title": "Code-driven AI illustrations more useful than images from dedicated image models",
         "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
         "dt": "2026-11-28T17:46:08",
-        "points": 15,
+        "points": 17,
         "submitter": "simonw",
         "commentsUrl": "https://news.ycombinator.com/item?id=50680097",
-        "numComments": 3
+        "numComments": 4
     },
     {
         "id": "50678708",
@@ -288,15 +298,5 @@
         "submitter": "sshah03",
         "commentsUrl": "https://news.ycombinator.com/item?id=50419657",
         "numComments": 0
-    },
-    {
-        "id": "50355251",
-        "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
-        "url": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
-        "dt": "2026-11-03T17:40:00",
-        "points": 740,
-        "submitter": "theanonymousone",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50355251",
-        "numComments": 214
     }
 ]
