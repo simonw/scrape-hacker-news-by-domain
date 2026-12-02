@@ -1,5 +1,15 @@
 [
     {
+        "id": "50724017",
+        "title": "Code-driven AI illustrations are more useful than images from image models",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "dt": "2026-12-02T01:56:11",
+        "points": 2,
+        "submitter": "gmays",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50724017",
+        "numComments": 0
+    },
+    {
         "id": "50715245",
         "title": "Week Progress",
         "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
@@ -288,15 +298,5 @@
         "submitter": "theanonymousone",
         "commentsUrl": "https://news.ycombinator.com/item?id=50355251",
         "numComments": 214
-    },
-    {
-        "id": "50336840",
-        "title": "The U.S. Census Bureau and \"Super Intelligence\"",
-        "url": "https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/",
-        "dt": "2026-11-02T13:55:45",
-        "points": 127,
-        "submitter": "torutofu",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50336840",
-        "numComments": 54
     }
 ]
