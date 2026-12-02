@@ -1,5 +1,15 @@
 [
     {
+        "id": "50728754",
+        "title": "Ty 1.0",
+        "url": "https://simonwillison.net/2026/Dec/1/ty/",
+        "dt": "2026-12-02T13:26:39",
+        "points": 1,
+        "submitter": "omegaSigma95",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50728754",
+        "numComments": 0
+    },
+    {
         "id": "50727937",
         "title": "Lenny's Podcast: Coding is solved \u2013 now what do we do?",
         "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
@@ -14,7 +24,7 @@
         "title": "Large CSV Imports in Datasette (Datasette Advent Day 1)",
         "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
         "dt": "2026-12-02T04:06:14",
-        "points": 1,
+        "points": 2,
         "submitter": "lumpa",
         "commentsUrl": "https://news.ycombinator.com/item?id=50724865",
         "numComments": 0
@@ -24,10 +34,10 @@
         "title": "Code-driven AI illustrations are more useful than images from image models",
         "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
         "dt": "2026-12-02T01:56:11",
-        "points": 284,
+        "points": 302,
         "submitter": "gmays",
         "commentsUrl": "https://news.ycombinator.com/item?id=50724017",
-        "numComments": 148
+        "numComments": 156
     },
     {
         "id": "50715245",
@@ -54,7 +64,7 @@
         "title": "Datasette-Charts 0.5a0",
         "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
         "dt": "2026-11-29T23:52:43",
-        "points": 4,
+        "points": 5,
         "submitter": "floornext",
         "commentsUrl": "https://news.ycombinator.com/item?id=50693785",
         "numComments": 0
@@ -287,16 +297,6 @@
         "points": 3,
         "submitter": "ingve",
         "commentsUrl": "https://news.ycombinator.com/item?id=50424737",
-        "numComments": 0
-    },
-    {
-        "id": "50421075",
-        "title": "Hide your slop PR descriptions behind <details><summary>",
-        "url": "https://simonwillison.net/2026/Nov/9/details-summary/",
-        "dt": "2026-11-09T04:28:49",
-        "points": 8,
-        "submitter": "acossta",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50421075",
         "numComments": 0
     }
 ]
