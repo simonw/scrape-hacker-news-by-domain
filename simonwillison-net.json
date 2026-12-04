@@ -1,5 +1,15 @@
 [
     {
+        "id": "50756906",
+        "title": "A simple Python implementation of the ReAct pattern for LLMs",
+        "url": "https://til.simonwillison.net/llms/python-react-pattern",
+        "dt": "2026-12-04T05:48:23",
+        "points": 1,
+        "submitter": "auraham",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50756906",
+        "numComments": 0
+    },
+    {
         "id": "50728754",
         "title": "Ty 1.0",
         "url": "https://simonwillison.net/2026/Dec/1/ty/",
@@ -288,15 +298,5 @@
         "submitter": "bigwheels",
         "commentsUrl": "https://news.ycombinator.com/item?id=50434310",
         "numComments": 173
-    },
-    {
-        "id": "50424737",
-        "title": "Hide your slop PR descriptions behind <details><summary>",
-        "url": "https://simonwillison.net/2026/Nov/9/details-summary/",
-        "dt": "2026-11-09T12:34:46",
-        "points": 3,
-        "submitter": "ingve",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50424737",
-        "numComments": 0
     }
 ]
