@@ -1,5 +1,15 @@
 [
     {
+        "id": "50802723",
+        "title": "Datasette in WebAssembly Using Datasette Lite (Datasette Advent Day 4)",
+        "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+        "dt": "2026-12-08T00:34:34",
+        "points": 1,
+        "submitter": "millspore",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50802723",
+        "numComments": 0
+    },
+    {
         "id": "50799300",
         "title": "Datasette Apps",
         "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
@@ -287,16 +297,6 @@
         "points": 3,
         "submitter": "jimauthors",
         "commentsUrl": "https://news.ycombinator.com/item?id=50450803",
-        "numComments": 0
-    },
-    {
-        "id": "50447258",
-        "title": "A simple Python implementation of the ReAct pattern for LLMs",
-        "url": "https://til.simonwillison.net/llms/python-react-pattern",
-        "dt": "2026-11-10T22:33:34",
-        "points": 3,
-        "submitter": "auraham",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50447258",
         "numComments": 0
     }
 ]
