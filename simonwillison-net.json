@@ -1,5 +1,15 @@
 [
     {
+        "id": "50865873",
+        "title": "Datasette-Llama-server-Mac 1.1.1a0",
+        "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+        "dt": "2026-12-12T14:33:17",
+        "points": 4,
+        "submitter": "millspore",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50865873",
+        "numComments": 2
+    },
+    {
         "id": "50833349",
         "title": "Dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
         "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
@@ -288,15 +298,5 @@
         "submitter": "simonw",
         "commentsUrl": "https://news.ycombinator.com/item?id=50534295",
         "numComments": 0
-    },
-    {
-        "id": "50464645",
-        "title": "LLM-Anthropic 0.31",
-        "url": "https://simonwillison.net/2026/Nov/9/llm-anthropic/",
-        "dt": "2026-11-12T08:48:58",
-        "points": 7,
-        "submitter": "millspore",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50464645",
-        "numComments": 1
     }
 ]
