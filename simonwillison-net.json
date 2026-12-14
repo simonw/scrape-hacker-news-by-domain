@@ -1,5 +1,15 @@
 [
     {
+        "id": "50889164",
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "dt": "2026-12-14T12:54:03",
+        "points": 2,
+        "submitter": "pdyc",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50889164",
+        "numComments": 0
+    },
+    {
         "id": "50882229",
         "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
         "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
@@ -288,15 +298,5 @@
         "submitter": "lumpa",
         "commentsUrl": "https://news.ycombinator.com/item?id=50545038",
         "numComments": 3
-    },
-    {
-        "id": "50539299",
-        "title": "GPT-6.2 Astra and GPT-6.2 Sol",
-        "url": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
-        "dt": "2026-11-17T22:40:23",
-        "points": 5,
-        "submitter": "acossta",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50539299",
-        "numComments": 0
     }
 ]
