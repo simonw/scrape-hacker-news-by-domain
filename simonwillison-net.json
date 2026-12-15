@@ -1,13 +1,23 @@
 [
     {
+        "id": "50899698",
+        "title": "Three LLM inflection points in twelve months",
+        "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+        "dt": "2026-12-15T01:17:56",
+        "points": 1,
+        "submitter": "andai",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50899698",
+        "numComments": 0
+    },
+    {
         "id": "50899404",
         "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
         "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
         "dt": "2026-12-15T00:41:50",
-        "points": 2,
+        "points": 25,
         "submitter": "bigwheels",
         "commentsUrl": "https://news.ycombinator.com/item?id=50899404",
-        "numComments": 0
+        "numComments": 7
     },
     {
         "id": "50889164",
@@ -288,15 +298,5 @@
         "submitter": "joshcsimmons",
         "commentsUrl": "https://news.ycombinator.com/item?id=50597959",
         "numComments": 12
-    },
-    {
-        "id": "50558092",
-        "title": "The PSF end-of-year fundraiser",
-        "url": "https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser/",
-        "dt": "2026-11-19T09:57:18",
-        "points": 2,
-        "submitter": "lumpa",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50558092",
-        "numComments": 0
     }
 ]
