@@ -1,5 +1,15 @@
 [
     {
+        "id": "50899404",
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "dt": "2026-12-15T00:41:50",
+        "points": 2,
+        "submitter": "bigwheels",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50899404",
+        "numComments": 0
+    },
+    {
         "id": "50889164",
         "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
         "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
@@ -288,15 +298,5 @@
         "submitter": "lumpa",
         "commentsUrl": "https://news.ycombinator.com/item?id=50558092",
         "numComments": 0
-    },
-    {
-        "id": "50545038",
-        "title": "External Sandboxes for Coding Agents",
-        "url": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/",
-        "dt": "2026-11-18T11:35:24",
-        "points": 5,
-        "submitter": "lumpa",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50545038",
-        "numComments": 3
     }
 ]
