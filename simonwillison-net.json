@@ -1,5 +1,15 @@
 [
     {
+        "id": "50965364",
+        "title": "Re2-Pyodide v1.1.20261208",
+        "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+        "dt": "2026-12-19T14:34:25",
+        "points": 4,
+        "submitter": "metaultra83",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50965364",
+        "numComments": 1
+    },
+    {
         "id": "50899698",
         "title": "Three LLM inflection points in twelve months",
         "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
@@ -288,15 +298,5 @@
         "submitter": "floornext",
         "commentsUrl": "https://news.ycombinator.com/item?id=50619882",
         "numComments": 0
-    },
-    {
-        "id": "50597959",
-        "title": "Muru \u2013 AI-assisted Rust server for Python apps by mod_WSGI's creator",
-        "url": "https://simonwillison.net/2026/Nov/21/muru/",
-        "dt": "2026-11-22T09:57:01",
-        "points": 81,
-        "submitter": "joshcsimmons",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50597959",
-        "numComments": 12
     }
 ]
