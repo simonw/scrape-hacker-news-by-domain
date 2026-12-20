@@ -1,5 +1,15 @@
 [
     {
+        "id": "50980343",
+        "title": "Autoresearching Apple's \"LLM in a Flash\" to run Qwen 397B locally",
+        "url": "https://simonwillison.net/2026/Mar/18/llm-in-a-flash/",
+        "dt": "2026-12-20T19:02:05",
+        "points": 1,
+        "submitter": "tosh",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50980343",
+        "numComments": 0
+    },
+    {
         "id": "50977090",
         "title": "Datasette-Enrichments-Re2 0.2a0",
         "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
@@ -288,15 +298,5 @@
         "submitter": "iLuddite",
         "commentsUrl": "https://news.ycombinator.com/item?id=50636242",
         "numComments": 0
-    },
-    {
-        "id": "50622196",
-        "title": "Ladybird's First Alpha Release",
-        "url": "https://simonwillison.net/2026/Nov/23/ladybird/",
-        "dt": "2026-11-24T01:19:09",
-        "points": 8,
-        "submitter": "thunderbong",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50622196",
-        "numComments": 1
     }
 ]
