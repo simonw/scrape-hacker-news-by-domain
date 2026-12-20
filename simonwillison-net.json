@@ -90,16 +90,6 @@
         "numComments": 0
     },
     {
-        "id": "50756906",
-        "title": "A simple Python implementation of the ReAct pattern for LLMs",
-        "url": "https://til.simonwillison.net/llms/python-react-pattern",
-        "dt": "2026-12-04T05:48:23",
-        "points": 3,
-        "submitter": "auraham",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50756906",
-        "numComments": 0
-    },
-    {
         "id": "50728754",
         "title": "Ty 1.0",
         "url": "https://simonwillison.net/2026/Dec/1/ty/",
@@ -107,16 +97,6 @@
         "points": 7,
         "submitter": "omegaSigma95",
         "commentsUrl": "https://news.ycombinator.com/item?id=50728754",
-        "numComments": 1
-    },
-    {
-        "id": "50727937",
-        "title": "Lenny's Podcast: Coding is solved \u2013 now what do we do?",
-        "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-        "dt": "2026-12-02T11:54:05",
-        "points": 1,
-        "submitter": "HowardLien",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50727937",
         "numComments": 1
     },
     {
@@ -130,16 +110,6 @@
         "numComments": 0
     },
     {
-        "id": "50724017",
-        "title": "Code-driven AI illustrations are more useful than images from image models",
-        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-        "dt": "2026-12-02T01:56:11",
-        "points": 477,
-        "submitter": "gmays",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50724017",
-        "numComments": 201
-    },
-    {
         "id": "50715245",
         "title": "Week Progress",
         "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
@@ -148,16 +118,6 @@
         "submitter": "ac-ciano",
         "commentsUrl": "https://news.ycombinator.com/item?id=50715245",
         "numComments": 0
-    },
-    {
-        "id": "50698827",
-        "title": "Lenny's Podcast: Coding is solved\u2013now what do we do?",
-        "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-        "dt": "2026-11-30T12:14:26",
-        "points": 14,
-        "submitter": "milali",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50698827",
-        "numComments": 3
     },
     {
         "id": "50693785",
@@ -230,26 +190,6 @@
         "numComments": 0
     },
     {
-        "id": "50657504",
-        "title": "Three LLM inflection points in twelve months",
-        "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-        "dt": "2026-11-26T17:35:44",
-        "points": 3,
-        "submitter": "codeclimber",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50657504",
-        "numComments": 0
-    },
-    {
-        "id": "50641114",
-        "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-        "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
-        "dt": "2026-11-25T11:24:54",
-        "points": 6,
-        "submitter": "omegaSigma95",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50641114",
-        "numComments": 0
-    },
-    {
         "id": "50640390",
         "title": "GPT 6.2 Astra Solves a Historical Mystery",
         "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
@@ -297,6 +237,66 @@
         "points": 4,
         "submitter": "floornext",
         "commentsUrl": "https://news.ycombinator.com/item?id=50619882",
+        "numComments": 0
+    },
+    {
+        "id": "50597959",
+        "title": "Muru \u2013 AI-assisted Rust server for Python apps by mod_WSGI's creator",
+        "url": "https://simonwillison.net/2026/Nov/21/muru/",
+        "dt": "2026-11-22T09:57:01",
+        "points": 81,
+        "submitter": "joshcsimmons",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50597959",
+        "numComments": 12
+    },
+    {
+        "id": "50558092",
+        "title": "The PSF end-of-year fundraiser",
+        "url": "https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser/",
+        "dt": "2026-11-19T09:57:18",
+        "points": 2,
+        "submitter": "lumpa",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50558092",
+        "numComments": 0
+    },
+    {
+        "id": "50539299",
+        "title": "GPT-6.2 Astra and GPT-6.2 Sol",
+        "url": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
+        "dt": "2026-11-17T22:40:23",
+        "points": 5,
+        "submitter": "acossta",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50539299",
+        "numComments": 0
+    },
+    {
+        "id": "50534295",
+        "title": "Full server-side Datasette Python app in the browser with service workers",
+        "url": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
+        "dt": "2026-11-17T16:52:36",
+        "points": 3,
+        "submitter": "simonw",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50534295",
+        "numComments": 0
+    },
+    {
+        "id": "50464645",
+        "title": "LLM-Anthropic 0.31",
+        "url": "https://simonwillison.net/2026/Nov/9/llm-anthropic/",
+        "dt": "2026-11-12T08:48:58",
+        "points": 7,
+        "submitter": "millspore",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50464645",
+        "numComments": 1
+    },
+    {
+        "id": "50450803",
+        "title": "Yonkers Rises",
+        "url": "https://simonwillison.net/2026/Nov/10/yonkers-rises/",
+        "dt": "2026-11-11T07:54:51",
+        "points": 3,
+        "submitter": "jimauthors",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50450803",
         "numComments": 0
     }
 ]
