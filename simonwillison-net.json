@@ -1,5 +1,15 @@
 [
     {
+        "id": "50985615",
+        "title": "Shot-scraper video: Helping coding agents record videos of their work",
+        "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+        "dt": "2026-12-21T04:23:24",
+        "points": 1,
+        "submitter": "subaelyo",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50985615",
+        "numComments": 0
+    },
+    {
         "id": "50980343",
         "title": "Autoresearching Apple's \"LLM in a Flash\" to run Qwen 397B locally",
         "url": "https://simonwillison.net/2026/Mar/18/llm-in-a-flash/",
@@ -288,15 +298,5 @@
         "submitter": "lumpa",
         "commentsUrl": "https://news.ycombinator.com/item?id=50640331",
         "numComments": 1
-    },
-    {
-        "id": "50636242",
-        "title": "Three LLM inflection points in twelve months",
-        "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-        "dt": "2026-11-24T23:18:20",
-        "points": 4,
-        "submitter": "iLuddite",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50636242",
-        "numComments": 0
     }
 ]
