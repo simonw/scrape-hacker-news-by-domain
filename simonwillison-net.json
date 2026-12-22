@@ -4,10 +4,10 @@
         "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
         "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
         "dt": "2026-12-22T00:09:39",
-        "points": 25,
+        "points": 99,
         "submitter": "acossta",
         "commentsUrl": "https://news.ycombinator.com/item?id=50999634",
-        "numComments": 2
+        "numComments": 21
     },
     {
         "id": "50999214",
@@ -74,7 +74,7 @@
         "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
         "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
         "dt": "2026-12-15T00:41:50",
-        "points": 952,
+        "points": 953,
         "submitter": "bigwheels",
         "commentsUrl": "https://news.ycombinator.com/item?id=50899404",
         "numComments": 459
