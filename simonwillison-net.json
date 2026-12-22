@@ -1,5 +1,25 @@
 [
     {
+        "id": "50999634",
+        "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+        "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+        "dt": "2026-12-22T00:09:39",
+        "points": 4,
+        "submitter": "acossta",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50999634",
+        "numComments": 0
+    },
+    {
+        "id": "50999214",
+        "title": "The <Datasette-Lite> Web Component (Datasette Advent Day 20)",
+        "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+        "dt": "2026-12-21T23:32:49",
+        "points": 6,
+        "submitter": "metaultra83",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50999214",
+        "numComments": 0
+    },
+    {
         "id": "50985615",
         "title": "Shot-scraper video: Helping coding agents record videos of their work",
         "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
@@ -278,25 +298,5 @@
         "submitter": "omegaSigma95",
         "commentsUrl": "https://news.ycombinator.com/item?id=50641114",
         "numComments": 0
-    },
-    {
-        "id": "50640390",
-        "title": "GPT 6.2 Astra Solves a Historical Mystery",
-        "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-        "dt": "2026-11-25T09:39:27",
-        "points": 7,
-        "submitter": "ac-ciano",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50640390",
-        "numComments": 2
-    },
-    {
-        "id": "50640331",
-        "title": "Three LLM inflection points in twelve months",
-        "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-        "dt": "2026-11-25T09:31:37",
-        "points": 4,
-        "submitter": "lumpa",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50640331",
-        "numComments": 1
     }
 ]
