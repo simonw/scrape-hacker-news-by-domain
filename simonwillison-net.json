@@ -1,5 +1,15 @@
 [
     {
+        "id": "51022883",
+        "title": "Using OpenTelemetry traces to find slow SQL in Datasette",
+        "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+        "dt": "2026-12-23T13:36:50",
+        "points": 3,
+        "submitter": "vexel2951",
+        "commentsUrl": "https://news.ycombinator.com/item?id=51022883",
+        "numComments": 0
+    },
+    {
         "id": "51006591",
         "title": "Quoting Artificial Analysis",
         "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
@@ -14,7 +24,7 @@
         "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
         "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
         "dt": "2026-12-22T00:09:39",
-        "points": 708,
+        "points": 709,
         "submitter": "acossta",
         "commentsUrl": "https://news.ycombinator.com/item?id=50999634",
         "numComments": 113
@@ -287,16 +297,6 @@
         "points": 3,
         "submitter": "theanonymousone",
         "commentsUrl": "https://news.ycombinator.com/item?id=50669837",
-        "numComments": 0
-    },
-    {
-        "id": "50657504",
-        "title": "Three LLM inflection points in twelve months",
-        "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-        "dt": "2026-11-26T17:35:44",
-        "points": 3,
-        "submitter": "codeclimber",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50657504",
         "numComments": 0
     }
 ]
