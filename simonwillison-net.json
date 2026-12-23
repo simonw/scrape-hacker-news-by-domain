@@ -1,5 +1,15 @@
 [
     {
+        "id": "51024472",
+        "title": "Quoting Boris Cherny",
+        "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+        "dt": "2026-12-23T15:35:33",
+        "points": 2,
+        "submitter": "mlapeter",
+        "commentsUrl": "https://news.ycombinator.com/item?id=51024472",
+        "numComments": 0
+    },
+    {
         "id": "51022883",
         "title": "Using OpenTelemetry traces to find slow SQL in Datasette",
         "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
@@ -24,7 +34,7 @@
         "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
         "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
         "dt": "2026-12-22T00:09:39",
-        "points": 709,
+        "points": 710,
         "submitter": "acossta",
         "commentsUrl": "https://news.ycombinator.com/item?id=50999634",
         "numComments": 114
@@ -287,16 +297,6 @@
         "points": 1,
         "submitter": "joshcsimmons",
         "commentsUrl": "https://news.ycombinator.com/item?id=50676195",
-        "numComments": 0
-    },
-    {
-        "id": "50669837",
-        "title": "Three LLM inflection points in twelve months",
-        "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-        "dt": "2026-11-27T18:08:01",
-        "points": 3,
-        "submitter": "theanonymousone",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50669837",
         "numComments": 0
     }
 ]
