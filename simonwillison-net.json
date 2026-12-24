@@ -1,5 +1,15 @@
 [
     {
+        "id": "51043893",
+        "title": "Datasette Edit (Datasette Advent Day 23)",
+        "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+        "dt": "2026-12-24T22:58:31",
+        "points": 3,
+        "submitter": "metaultra83",
+        "commentsUrl": "https://news.ycombinator.com/item?id=51043893",
+        "numComments": 0
+    },
+    {
         "id": "51024472",
         "title": "Quoting Boris Cherny",
         "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
@@ -288,15 +298,5 @@
         "submitter": "ac-ciano",
         "commentsUrl": "https://news.ycombinator.com/item?id=50678708",
         "numComments": 2
-    },
-    {
-        "id": "50676195",
-        "title": "Sqlite3_rsync: Database Remote-Copy Tool for SQLite",
-        "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-        "dt": "2026-11-28T09:54:14",
-        "points": 1,
-        "submitter": "joshcsimmons",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50676195",
-        "numComments": 0
     }
 ]
