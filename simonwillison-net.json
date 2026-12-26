@@ -1,5 +1,15 @@
 [
     {
+        "id": "51056440",
+        "title": "Pelican Carols",
+        "url": "https://static.simonwillison.net/static/2026/pelican-carols/index.html",
+        "dt": "2026-12-26T02:09:50",
+        "points": 1,
+        "submitter": "vismit2000",
+        "commentsUrl": "https://news.ycombinator.com/item?id=51056440",
+        "numComments": 0
+    },
+    {
         "id": "51043893",
         "title": "Datasette Edit (Datasette Advent Day 23)",
         "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
@@ -288,15 +298,5 @@
         "submitter": "simonw",
         "commentsUrl": "https://news.ycombinator.com/item?id=50680097",
         "numComments": 4
-    },
-    {
-        "id": "50678708",
-        "title": "Datasette-Charts 0.4a0",
-        "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-        "dt": "2026-11-28T15:36:02",
-        "points": 2,
-        "submitter": "ac-ciano",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50678708",
-        "numComments": 2
     }
 ]
