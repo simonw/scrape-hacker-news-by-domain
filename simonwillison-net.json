@@ -1,5 +1,15 @@
 [
     {
+        "id": "51061453",
+        "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+        "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+        "dt": "2026-12-26T14:33:06",
+        "points": 5,
+        "submitter": "metaultra83",
+        "commentsUrl": "https://news.ycombinator.com/item?id=51061453",
+        "numComments": 0
+    },
+    {
         "id": "51060898",
         "title": "I build and release Datasette plugins (Datasette Advent Day 25)",
         "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
@@ -287,16 +297,6 @@
         "points": 4,
         "submitter": "lumpa",
         "commentsUrl": "https://news.ycombinator.com/item?id=50689270",
-        "numComments": 0
-    },
-    {
-        "id": "50685113",
-        "title": "Code-driven AI illustrations more useful than images from dedicated image models",
-        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-        "dt": "2026-11-29T04:54:01",
-        "points": 11,
-        "submitter": "thunderbong",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50685113",
         "numComments": 0
     }
 ]
