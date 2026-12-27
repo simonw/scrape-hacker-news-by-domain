@@ -1,15 +1,5 @@
 [
     {
-        "id": "51074286",
-        "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-        "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-        "dt": "2026-12-27T14:40:29",
-        "points": 4,
-        "submitter": "watch_gamma50",
-        "commentsUrl": "https://news.ycombinator.com/item?id=51074286",
-        "numComments": 0
-    },
-    {
         "id": "51061453",
         "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
         "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
@@ -297,6 +287,16 @@
         "points": 5,
         "submitter": "floornext",
         "commentsUrl": "https://news.ycombinator.com/item?id=50693785",
+        "numComments": 0
+    },
+    {
+        "id": "50689270",
+        "title": "Code-driven AI illustrations more useful than images from dedicated image models",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "dt": "2026-11-29T16:12:12",
+        "points": 4,
+        "submitter": "lumpa",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50689270",
         "numComments": 0
     }
 ]
