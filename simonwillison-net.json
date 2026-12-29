@@ -1,5 +1,15 @@
 [
     {
+        "id": "51111443",
+        "title": "Datasette video advent calendar retrospective",
+        "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+        "dt": "2026-12-29T22:52:08",
+        "points": 3,
+        "submitter": "lemming",
+        "commentsUrl": "https://news.ycombinator.com/item?id=51111443",
+        "numComments": 0
+    },
+    {
         "id": "51099794",
         "title": "Fetching and streaming user-provided URLs with safehttpx",
         "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
@@ -288,15 +298,5 @@
         "submitter": "ac-ciano",
         "commentsUrl": "https://news.ycombinator.com/item?id=50715245",
         "numComments": 0
-    },
-    {
-        "id": "50698827",
-        "title": "Lenny's Podcast: Coding is solved\u2013now what do we do?",
-        "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-        "dt": "2026-11-30T12:14:26",
-        "points": 14,
-        "submitter": "milali",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50698827",
-        "numComments": 3
     }
 ]
