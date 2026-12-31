@@ -10,6 +10,16 @@
         "numComments": 0
     },
     {
+        "id": "51099794",
+        "title": "Fetching and streaming user-provided URLs with safehttpx",
+        "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+        "dt": "2026-12-29T06:20:22",
+        "points": 3,
+        "submitter": "FinnAnderson",
+        "commentsUrl": "https://news.ycombinator.com/item?id=51099794",
+        "numComments": 0
+    },
+    {
         "id": "51087416",
         "title": "Datasette-Sparklines 0.1",
         "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
@@ -47,6 +57,16 @@
         "points": 2,
         "submitter": "vismit2000",
         "commentsUrl": "https://news.ycombinator.com/item?id=51056440",
+        "numComments": 0
+    },
+    {
+        "id": "51043893",
+        "title": "Datasette Edit (Datasette Advent Day 23)",
+        "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+        "dt": "2026-12-24T22:58:31",
+        "points": 6,
+        "submitter": "metaultra83",
+        "commentsUrl": "https://news.ycombinator.com/item?id=51043893",
         "numComments": 0
     },
     {
@@ -100,6 +120,16 @@
         "numComments": 0
     },
     {
+        "id": "50985615",
+        "title": "Shot-scraper video: Helping coding agents record videos of their work",
+        "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+        "dt": "2026-12-21T04:23:24",
+        "points": 1,
+        "submitter": "subaelyo",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50985615",
+        "numComments": 0
+    },
+    {
         "id": "50980343",
         "title": "Autoresearching Apple's \"LLM in a Flash\" to run Qwen 397B locally",
         "url": "https://simonwillison.net/2026/Mar/18/llm-in-a-flash/",
@@ -120,6 +150,16 @@
         "numComments": 0
     },
     {
+        "id": "50965364",
+        "title": "Re2-Pyodide v1.1.20261208",
+        "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+        "dt": "2026-12-19T14:34:25",
+        "points": 4,
+        "submitter": "metaultra83",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50965364",
+        "numComments": 2
+    },
+    {
         "id": "50899698",
         "title": "Three LLM inflection points in twelve months",
         "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
@@ -128,6 +168,16 @@
         "submitter": "andai",
         "commentsUrl": "https://news.ycombinator.com/item?id=50899698",
         "numComments": 0
+    },
+    {
+        "id": "50899404",
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "dt": "2026-12-15T00:41:50",
+        "points": 953,
+        "submitter": "bigwheels",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50899404",
+        "numComments": 460
     },
     {
         "id": "50889164",
@@ -190,6 +240,16 @@
         "numComments": 0
     },
     {
+        "id": "50756906",
+        "title": "A simple Python implementation of the ReAct pattern for LLMs",
+        "url": "https://til.simonwillison.net/llms/python-react-pattern",
+        "dt": "2026-12-04T05:48:23",
+        "points": 3,
+        "submitter": "auraham",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50756906",
+        "numComments": 0
+    },
+    {
         "id": "50728754",
         "title": "Ty 1.0",
         "url": "https://simonwillison.net/2026/Dec/1/ty/",
@@ -197,6 +257,16 @@
         "points": 7,
         "submitter": "omegaSigma95",
         "commentsUrl": "https://news.ycombinator.com/item?id=50728754",
+        "numComments": 1
+    },
+    {
+        "id": "50727937",
+        "title": "Lenny's Podcast: Coding is solved \u2013 now what do we do?",
+        "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+        "dt": "2026-12-02T11:54:05",
+        "points": 1,
+        "submitter": "HowardLien",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50727937",
         "numComments": 1
     },
     {
@@ -210,6 +280,16 @@
         "numComments": 0
     },
     {
+        "id": "50724017",
+        "title": "Code-driven AI illustrations are more useful than images from image models",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "dt": "2026-12-02T01:56:11",
+        "points": 477,
+        "submitter": "gmays",
+        "commentsUrl": "https://news.ycombinator.com/item?id=50724017",
+        "numComments": 201
+    },
+    {
         "id": "50715245",
         "title": "Week Progress",
         "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
@@ -218,85 +298,5 @@
         "submitter": "ac-ciano",
         "commentsUrl": "https://news.ycombinator.com/item?id=50715245",
         "numComments": 0
-    },
-    {
-        "id": "50693785",
-        "title": "Datasette-Charts 0.5a0",
-        "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
-        "dt": "2026-11-29T23:52:43",
-        "points": 5,
-        "submitter": "floornext",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50693785",
-        "numComments": 0
-    },
-    {
-        "id": "50689270",
-        "title": "Code-driven AI illustrations more useful than images from dedicated image models",
-        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-        "dt": "2026-11-29T16:12:12",
-        "points": 4,
-        "submitter": "lumpa",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50689270",
-        "numComments": 0
-    },
-    {
-        "id": "50685113",
-        "title": "Code-driven AI illustrations more useful than images from dedicated image models",
-        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-        "dt": "2026-11-29T04:54:01",
-        "points": 11,
-        "submitter": "thunderbong",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50685113",
-        "numComments": 0
-    },
-    {
-        "id": "50680097",
-        "title": "Code-driven AI illustrations more useful than images from dedicated image models",
-        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-        "dt": "2026-11-28T17:46:08",
-        "points": 17,
-        "submitter": "simonw",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50680097",
-        "numComments": 4
-    },
-    {
-        "id": "50678708",
-        "title": "Datasette-Charts 0.4a0",
-        "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-        "dt": "2026-11-28T15:36:02",
-        "points": 2,
-        "submitter": "ac-ciano",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50678708",
-        "numComments": 2
-    },
-    {
-        "id": "50676195",
-        "title": "Sqlite3_rsync: Database Remote-Copy Tool for SQLite",
-        "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-        "dt": "2026-11-28T09:54:14",
-        "points": 1,
-        "submitter": "joshcsimmons",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50676195",
-        "numComments": 0
-    },
-    {
-        "id": "50669837",
-        "title": "Three LLM inflection points in twelve months",
-        "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-        "dt": "2026-11-27T18:08:01",
-        "points": 3,
-        "submitter": "theanonymousone",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50669837",
-        "numComments": 0
-    },
-    {
-        "id": "50640390",
-        "title": "GPT 6.2 Astra Solves a Historical Mystery",
-        "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-        "dt": "2026-11-25T09:39:27",
-        "points": 7,
-        "submitter": "ac-ciano",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50640390",
-        "numComments": 2
     }
 ]
