@@ -1,5 +1,25 @@
 [
     {
+        "id": "51140847",
+        "title": "Unkernel",
+        "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+        "dt": "2027-01-01T00:35:26",
+        "points": 6,
+        "submitter": "ndr",
+        "commentsUrl": "https://news.ycombinator.com/item?id=51140847",
+        "numComments": 2
+    },
+    {
+        "id": "51140320",
+        "title": "Grok 5 and River-1-Base",
+        "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+        "dt": "2026-12-31T23:40:31",
+        "points": 8,
+        "submitter": "acossta",
+        "commentsUrl": "https://news.ycombinator.com/item?id=51140320",
+        "numComments": 0
+    },
+    {
         "id": "51111443",
         "title": "Datasette video advent calendar retrospective",
         "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
@@ -277,26 +297,6 @@
         "points": 2,
         "submitter": "lumpa",
         "commentsUrl": "https://news.ycombinator.com/item?id=50724865",
-        "numComments": 0
-    },
-    {
-        "id": "50724017",
-        "title": "Code-driven AI illustrations are more useful than images from image models",
-        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-        "dt": "2026-12-02T01:56:11",
-        "points": 477,
-        "submitter": "gmays",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50724017",
-        "numComments": 201
-    },
-    {
-        "id": "50715245",
-        "title": "Week Progress",
-        "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
-        "dt": "2026-12-01T14:12:06",
-        "points": 3,
-        "submitter": "ac-ciano",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50715245",
         "numComments": 0
     }
 ]
