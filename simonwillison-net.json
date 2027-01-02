@@ -1,5 +1,15 @@
 [
     {
+        "id": "51154827",
+        "title": "2026 in LLMs: The year of tools in a loop",
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+        "dt": "2027-01-02T01:14:47",
+        "points": 2,
+        "submitter": "simonw",
+        "commentsUrl": "https://news.ycombinator.com/item?id=51154827",
+        "numComments": 0
+    },
+    {
         "id": "51140847",
         "title": "Unkernel",
         "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
@@ -288,15 +298,5 @@
         "submitter": "HowardLien",
         "commentsUrl": "https://news.ycombinator.com/item?id=50727937",
         "numComments": 1
-    },
-    {
-        "id": "50724865",
-        "title": "Large CSV Imports in Datasette (Datasette Advent Day 1)",
-        "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
-        "dt": "2026-12-02T04:06:14",
-        "points": 2,
-        "submitter": "lumpa",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50724865",
-        "numComments": 0
     }
 ]
