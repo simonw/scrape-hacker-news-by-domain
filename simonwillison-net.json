@@ -1,13 +1,23 @@
 [
     {
+        "id": "51158603",
+        "title": "No More Trivial Problems",
+        "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+        "dt": "2027-01-02T10:41:03",
+        "points": 1,
+        "submitter": "ndr",
+        "commentsUrl": "https://news.ycombinator.com/item?id=51158603",
+        "numComments": 0
+    },
+    {
         "id": "51154827",
         "title": "2026 in LLMs: The year of tools in a loop",
         "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
         "dt": "2027-01-02T01:14:47",
-        "points": 268,
+        "points": 284,
         "submitter": "simonw",
         "commentsUrl": "https://news.ycombinator.com/item?id=51154827",
-        "numComments": 128
+        "numComments": 140
     },
     {
         "id": "51140847",
@@ -287,16 +297,6 @@
         "points": 7,
         "submitter": "omegaSigma95",
         "commentsUrl": "https://news.ycombinator.com/item?id=50728754",
-        "numComments": 1
-    },
-    {
-        "id": "50727937",
-        "title": "Lenny's Podcast: Coding is solved \u2013 now what do we do?",
-        "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-        "dt": "2026-12-02T11:54:05",
-        "points": 1,
-        "submitter": "HowardLien",
-        "commentsUrl": "https://news.ycombinator.com/item?id=50727937",
         "numComments": 1
     }
 ]
